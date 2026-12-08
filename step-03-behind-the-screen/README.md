@@ -123,11 +123,20 @@ Write step-03-behind-the-screen/work/desk-sheet.md, one page for Rosa, with four
 
 Read it, and correct anything that isn't true of your setup.
 
-**7. Schedule the reminder list.** In Claude Desktop, create a scheduled task that runs once, about an hour from now, in this project (see [Finding things in the apps](../step-00-readiness-check/README.md#a-scheduled-task) for where). Use this as its instruction (each run starts fresh, so the instruction must say everything):
+**7. Schedule the reminder list.** Ask Claude to create a scheduled task that runs once, about an hour from now. In your project's main chat, paste the prompt below. Its first line asks for the task; the rest is the task's instruction, and because each run starts fresh, the instruction must say everything:
 
 ```text
+Create a scheduled task that runs once, about an hour from now, with exactly the instructions below.
+
 Prepare a draft list of payment reminders for Copperleaf Supply as of Monday 2 November 2026. Use step-02-three-deliverables/work/claude/figures.csv for what is still open and copperleaf/policies/credit-and-collections-policy.md section 5 for the schedule: for each overdue invoice, the highest stage it has reached (7, 21, 35, 45 or 60 days overdue), the action, and who does it. Leave out disputed invoices (section 6.2). Save the list as step-03-behind-the-screen/work/reminder-list-run-1.md, with a line at the top saying the files and policy version you used. Draft only: send nothing, contact nobody, and change no other file. Never commit or push.
 ```
+
+> 🕒 **Scheduled tasks with a local environment.** Your project works on the folder on your computer, so this task must run there too. A task created in the project itself runs in the cloud and can't reach your folder, which is why you ask Claude to create it instead of using the project's **Scheduled** panel (it has no **New task** button for this).
+>
+> - **It is created on your computer, not in the project.** With your local computer selected as the environment, the task is saved under your home folder, at `~/.claude/scheduled-tasks/<task-name>/SKILL.md`. It won't appear in the project's **Scheduled** panel, and it runs only while the Claude desktop app is open and your computer is awake.
+> - **Approve the first run.** The first run may stop to ask for your permission, for example before it saves a file. Check what it is asking, then allow it. You can also click **Run now** once, to give that approval ahead of time.
+> - **Find it in the desktop app.** Open **Scheduled** in the Claude desktop app's main left sidebar to see the task and its runs. It doesn't appear under **Scheduled** in the browser.
+> - **The result is in your folder.** The run saves `step-03-behind-the-screen/work/reminder-list-run-1.md` in your local folder, so it appears in GitHub Desktop's **Changes** like any other file.
 
 Keep your computer awake and Claude Desktop open until it runs (README, "Keep your computer awake").
 
