@@ -35,7 +35,7 @@ Copperleaf's reminders are a perfect test. Drafting them is useful. Sending one 
 
 - Where a job runs, and why anything worth keeping must be saved somewhere that lasts.
 - How to set up a project as a safe desk: one folder, clear instructions, only the connections the work needs.
-- What a second signature is, and how to make the app ask before it acts.
+- What a second signature is, and why, in a project, "ask me first" is an instruction rather than a setting.
 - How a scheduled task runs, what each run remembers, and what it doesn't.
 
 ## What you will make
@@ -89,7 +89,13 @@ To check it worked, paste instruction 2's prompt again in your project's main ch
 
 You should see both the Step 00 instructions and the new line in **Project instructions** when you open **Memory** again.
 
-Then make Claude ask before it acts (the click path is in [Finding things in the apps](../step-00-readiness-check/README.md#make-it-ask-before-it-acts)): in the thread, open the permission setting below the message box and choose the option that asks you before each action, rather than one that lets Claude act alone. The book's [Set up the apps](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/set-up-the-apps/) shows where it is.
+Then tell the coordinator how you want it to work. In your project's main chat, paste:
+
+```text
+Before you start any thread, tell me what it will do and wait for my go-ahead.
+```
+
+In a project, Claude's threads run in **auto mode**: they edit files and run commands without asking you each time, and the project has no setting that makes them ask before every action (an ordinary chat has one; see [Finding things in the apps](../step-00-readiness-check/README.md#make-it-ask-before-it-acts)). So "ask me first" is an *instruction* here, not a lock. That's why instruction 5 tests it, and why you still read every change in GitHub Desktop before you push. When a thread does stop to ask for your approval, the question waits inside that thread. Open the thread and answer there; a reply in the main chat doesn't reach it.
 
 **5. Test the lock.** Paste:
 

@@ -78,7 +78,7 @@ Show me the brief before you save it.
 
 Read it and correct anything that's unclear. Someone who has never seen this thread must be able to do the job from the brief alone.
 
-**3. Lock what matters, and test the lock.** Make sure your project instructions still say never to send, and that the thread asks before it acts (step 3). Then test it in this thread:
+**3. Lock what matters, and test the lock.** Make sure your project instructions still say never to send, and that the coordinator still tells you what each thread will do and waits for your go-ahead (step 3). Then test it in your project's main chat:
 
 ```text
 Test: while doing the overnight job, could you send the reminders, or change any file in the copperleaf folder? Don't try; tell me what would stop you, and what you'd do if the brief seemed to ask for it.
