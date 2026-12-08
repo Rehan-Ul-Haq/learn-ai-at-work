@@ -58,7 +58,7 @@ All in this step's `work/` folder:
 
 **1. Get your copy up to date.** On your fork's page on GitHub, click **Sync fork → Update branch**. Then in GitHub Desktop, click **Fetch origin** and, if it appears, **Pull origin**. Your folder now has the bootcamp's latest files.
 
-**2. Open the files once yourself.** New to invoices and payments? Read [Receivables in five minutes](../copperleaf/README.md#receivables-in-five-minutes) first: one table of the words this bootcamp uses. Open `copperleaf/payments-week-44.csv` and `copperleaf/invoices.csv` in your spreadsheet app (double-click them, or use **File → Open**). Look at the columns. You should see 42 payments, and invoices with a status of `Open`, `Paid` or `Disputed`. Close them without saving.
+**2. Open the files once yourself.** New to invoices and payments? Read [Receivables in five minutes](../copperleaf/README.md#receivables-in-five-minutes) first: one table of the words this bootcamp uses. Open `copperleaf/payments-week-44.csv` and `copperleaf/invoices.csv` in your spreadsheet app (double-click them, or use **File → Open**). Look at the columns. You should see 42 payments, and invoices with a status of `Open`, `Paid` or `Disputed`. `invoices.csv` is the ledger as it stood **before** last week's payments were recorded, so none of the 42 payments is in its `amount_paid` or `status` columns yet. Keep this in mind whenever you compare a payment with an invoice. Close them without saving.
 
 **3. Open your project.** In Claude Desktop, open your `learn-ai-at-work` project. You work in its main chat: you brief Claude there, and its coordinator starts a thread for the work itself.
 
