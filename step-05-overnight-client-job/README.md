@@ -82,7 +82,17 @@ Constraints: draft only; send nothing and contact nobody. Use only those files. 
 Show me the brief before you save it.
 ```
 
-Read it and correct anything that's unclear. Someone who has never seen this thread must be able to do the job from the brief alone, because the brief is the whole instruction of the overnight task: in instruction 5, the task is told to read this file and nothing else. If the brief says never to commit or push, take that line out: it is a rule for this project, and a cloud run can save its work only by committing to its own branch.
+Claude shows you the brief and waits: nothing is saved yet. Read it and correct anything that's unclear. Someone who has never seen this thread must be able to do the job from the brief alone, because the brief is the whole instruction of the overnight task: in instruction 5, the task is told to read this file and nothing else.
+
+> 💡 **One line to look for.** If the brief says never to commit or push, take that line out: it is a rule for this project, and a cloud run can save its work only by committing to its own branch.
+
+When the brief reads right, tell Claude to save it:
+
+```text
+Save the brief as step-05-overnight-client-job/work/brief.md, exactly as you showed it with my corrections. Change nothing else.
+```
+
+To check it worked, open GitHub Desktop: `step-05-overnight-client-job/work/brief.md` is listed under **Changes**. Open it there and read it once more, because this file, not the chat, is what the overnight run reads.
 
 **3. Set up your cloud project (once).** *Cloud run only.* Your `learn-ai-at-work` project works on the folder on your computer, so its work stops when your computer sleeps. For a job that runs overnight you make a second project that works on your fork on GitHub. Its threads run in the cloud, on the borrowed desks you met in [Step 03: Behind the Screen](../step-03-behind-the-screen/README.md). You set it up once and use it again in later steps. It needs a Claude Pro plan or higher.
 
@@ -96,7 +106,12 @@ Read it and correct anything that's unclear. Someone who has never seen this thr
 6. Back in Claude, click **Check again** if you see it. Then choose your fork from the list: `<your-username>/learn-ai-at-work`. Make sure it is your own fork, not `panaversity/learn-ai-at-work`.
 7. If you see a **Project coordinator** switch, leave it on. Click **Create project**.
 
-The project opens on its main chat, with your fork listed under **Context**. If Claude suggests repositories or scheduled tasks to add, don't accept them: you ask for what you need in instruction 5.
+The project opens on its main chat. If Claude suggests repositories or scheduled tasks to add, don't accept them: you ask for what you need in instruction 5.
+
+*Check what the project works on:*
+
+1. Click the gear icon at the top of the project to open its settings, and go to **Environment**.
+2. Under **Repositories in every thread**, you should see `<your-username>/learn-ai-at-work`. The **Context** tab lists only instructions and files, so your fork doesn't appear there.
 
 *Check the access on GitHub:*
 
@@ -120,7 +135,7 @@ The app can write to your fork: that is how the night's work gets saved. Nothing
 
 These differ from your first project's instructions in one way. There, Claude never commits or pushes. Here it must, because a borrowed desk is cleared when the job ends (as Step 03 showed), and a pushed branch is the only part of the work that lasts. A branch holds the files; a pull request is only a page on GitHub that proposes merging a branch, and from a fork it can point at the bootcamp's own repo, so the instructions forbid it.
 
-While you are in the settings, open **Environment**. Your threads run in a **cloud environment**: the saved settings for what a borrowed desk can reach on the internet. Claude makes one called **Default** for you the first time you set up work in the cloud, with limited network access. Leave it as it is.
+While you are in the settings, open **Environment** again and look at **Cloud environment**. A cloud environment is the saved settings for what a borrowed desk can reach on the internet. The menu may say **Select a cloud environment**: leave it as it is. Until you pick one, your threads use a default environment with limited network access.
 
 *Check what the project can actually do.* In the cloud project's main chat, paste:
 
